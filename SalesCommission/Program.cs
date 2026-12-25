@@ -1,5 +1,4 @@
-﻿
-// ========== EMPLOYEE DATA ==========
+﻿// ========== EMPLOYEE DATA ==========
 string employeeName = "Mona Adel";
 decimal basicSalary = 8000m;
 decimal grossSales = 210000m;
@@ -35,6 +34,7 @@ else if (monthlyTarget <= 0)
     isValid = false;
     errorMessage = "Error: Monthly target must be greater than zero.";
 }
+
 if (isValid)
 {
     // ========== CALCULATIONS ==========
@@ -69,7 +69,7 @@ if (isValid)
     decimal finalCommission = originalCommission - commissionDeduction;
 
     // ========== REPORT ==========
-       Console.WriteLine("==================================================");
+    Console.WriteLine("==================================================");
     Console.WriteLine("SALES REPORT");
     Console.WriteLine("==================================================");
     Console.WriteLine($"Employee Name        : {employeeName}");
@@ -80,6 +80,12 @@ if (isValid)
     Console.WriteLine($"Net Sales            : {netSales:N2} EGP");
     Console.WriteLine($"Monthly Target       : {monthlyTarget:N2} EGP");
     Console.WriteLine($"Target Achievement   : {targetAchievement:N2}%");
+    Console.WriteLine($"Return Rate          : {returnRate:N2}%");
+    Console.WriteLine("--------------------------------------------------");
+    Console.WriteLine($"Commission Rate      : {commissionRate * 100m:N0}%");
+    Console.WriteLine($"Original Commission  : {originalCommission:N2} EGP");
+    Console.WriteLine($"Commission Deduction : {commissionDeduction:N2} EGP");
+    Console.WriteLine($"Final Commission     : {finalCommission:N2} EGP");
 }
 else
 {
